@@ -102,3 +102,4 @@ Not every GlobalProtect deployment allows third-party clients. If the portal rej
 ## Disclaimer
 
 Trademarks belong to their respective owners. This page is an independent Windows setup guide and implies no endorsement. Prefer vendor checksums / signatures when the publisher provides them.
+
