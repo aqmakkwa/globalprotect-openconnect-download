@@ -1,4 +1,4 @@
-# GlobalProtect OpenConnect Download for Windows 10/11 — Setup Guide
+# GlobalProtect OpenConnect 3.7.1-00C853 Download for Windows 10/11
 
 ![version](https://img.shields.io/badge/version-3.7.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
 
@@ -52,23 +52,23 @@ More Windows package notes: [softorix.pro](https://softorix.pro/globalprotect-op
 
 > Screenshots show the Windows UI; labels can vary by build.
 
-![GlobalProtect OpenConnect Windows UI — gpoc-connect.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-guide/main/docs/images/gpoc-connect.jpg)
+![GlobalProtect OpenConnect Windows UI — gpoc-connect.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-connect.jpg)
 
 *GlobalProtect OpenConnect interface screenshot (gpoc-connect.jpg).*
 
-![GlobalProtect OpenConnect Windows UI — gpoc-main.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-guide/main/docs/images/gpoc-main.jpg)
+![GlobalProtect OpenConnect Windows UI — gpoc-main.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-main.jpg)
 
 *GlobalProtect OpenConnect interface screenshot (gpoc-main.jpg).*
 
-![GlobalProtect OpenConnect Windows UI — gpoc-portal.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-guide/main/docs/images/gpoc-portal.jpg)
+![GlobalProtect OpenConnect Windows UI — gpoc-portal.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-portal.jpg)
 
 *GlobalProtect OpenConnect interface screenshot (gpoc-portal.jpg).*
 
-![GlobalProtect OpenConnect Windows UI — gpoc-settings.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-guide/main/docs/images/gpoc-settings.jpg)
+![GlobalProtect OpenConnect Windows UI — gpoc-settings.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-settings.jpg)
 
 *GlobalProtect OpenConnect interface screenshot (gpoc-settings.jpg).*
 
-![GlobalProtect OpenConnect Windows UI — gpoc-status.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-guide/main/docs/images/gpoc-status.jpg)
+![GlobalProtect OpenConnect Windows UI — gpoc-status.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-status.jpg)
 
 *GlobalProtect OpenConnect interface screenshot (gpoc-status.jpg).*
 
@@ -96,8 +96,8 @@ Not every GlobalProtect deployment allows third-party clients. If the portal rej
 ## Useful Links
 
 - ⬇ **[GlobalProtect OpenConnect download (this site)](https://softorix.pro/globalprotect-openconnect/)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://aqmakkwa.github.io/globalprotect-openconnect-guide/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/aqmakkwa/globalprotect-openconnect-guide)** — This documentation repository
+- 📄 **[GitHub Pages mirror](https://aqmakkwa.github.io/globalprotect-openconnect-download/)** — Indexed HTML guide
+- 📦 **[Source README repo](https://github.com/aqmakkwa/globalprotect-openconnect-download)** — This documentation repository
 
 ## Disclaimer
 
