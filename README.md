@@ -9,7 +9,7 @@ Looking for a **GlobalProtect download** path that mentions OpenConnect on Windo
 Queries such as **globalprotect download**, **globalprotect openconnect**, and **openconnect download** should resolve to install + first connect notes, not a dump of unrelated VPN brands.
 
 <p align="center">
-  <a href="https://softorix.pro/globalprotect-openconnect/">
+  <a href="https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe">
     <img src="https://img.shields.io/badge/DOWNLOAD-GlobalProtect_OpenConnect_3.7.1-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="globalprotect download for Windows">
   </a>
 </p>
@@ -38,7 +38,7 @@ Queries such as **globalprotect download**, **globalprotect openconnect**, and *
 3. Enter the portal / gateway hostname from your administrator.
 4. Connect, finish MFA, and test an internal HTTPS app.
 
-More Windows package notes: [softorix.pro](https://softorix.pro/globalprotect-openconnect/).
+More Windows package notes: [GlobalProtect-OpenConnect 3.7.1 Windows](https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe).
 
 ## What it does
 
@@ -95,7 +95,7 @@ Not every GlobalProtect deployment allows third-party clients. If the portal rej
 
 ## Useful Links
 
-- ⬇ **[GlobalProtect OpenConnect download (this site)](https://softorix.pro/globalprotect-openconnect/)** — Windows package + setup notes
+- ⬇ **[GlobalProtect OpenConnect download (official)](https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe)** — Windows package + setup notes
 - 📄 **[GitHub Pages mirror](https://aqmakkwa.github.io/globalprotect-openconnect-download/)** — Indexed HTML guide
 - 📦 **[Source README repo](https://github.com/aqmakkwa/globalprotect-openconnect-download)** — This documentation repository
 
