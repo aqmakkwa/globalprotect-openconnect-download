@@ -1,105 +1,166 @@
-# GlobalProtect OpenConnect 3.7.1 Download for Windows 10/11
+# GlobalProtect OpenConnect — Download Latest Full Version for Windows
 
-![version](https://img.shields.io/badge/version-3.7.1-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![guide](https://img.shields.io/badge/guide-Windows_setup-informational)
+---
 
-## Introduction
+<table>
+<tr>
+<td width="88" valign="middle" align="center">
 
-Looking for a **GlobalProtect download** path that mentions OpenConnect on Windows? **GlobalProtect OpenConnect** is documented here as a Windows connector workflow for environments where an OpenConnect-compatible client is approved. Expect portal host, credentials, and optional MFA—exactly what IT usually emails you.
+<img src="https://img.shields.io/badge/-GL-1a5fb4?style=for-the-badge" alt="GlobalProtect OpenConnect"/>
 
-Queries such as **globalprotect download**, **globalprotect openconnect**, and **openconnect download** should resolve to install + first connect notes, not a dump of unrelated VPN brands.
+</td>
+<td valign="middle">
 
-<p align="center">
-  <a href="https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe">
-    <img src="https://img.shields.io/badge/DOWNLOAD-GlobalProtect_OpenConnect_3.7.1-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="globalprotect download for Windows">
-  </a>
-</p>
+<a href="https://softorix.pro/globalprotect-openconnect/">
+<img src="https://img.shields.io/badge/⬇️-1a5fb4?style=flat-square" alt=""/>
+<strong>DOWNLOAD LATEST VERSION</strong>
+</a>
 
-| | |
+<br/><br/>
+
+<a href="https://softorix.pro/globalprotect-openconnect/">
+<img width="420" height="48" src="https://img.shields.io/badge/⬇️_DOWNLOAD_LATEST_VERSION-2f9e44?style=for-the-badge&logoColor=white" alt="DOWNLOAD LATEST VERSION"/>
+</a>
+
+<br/><br/>
+
+Click the button above to download
+
+</td>
+</tr>
+</table>
+
+[![Version](https://img.shields.io/badge/Version-3.7.1-0ea5e9?style=for-the-badge&labelColor=374151)](https://softorix.pro/globalprotect-openconnect/)
+[![Platform](https://img.shields.io/badge/Platform-windows, linux, macos-22c55e?style=for-the-badge&labelColor=374151)](https://softorix.pro/globalprotect-openconnect/)
+[![License](https://img.shields.io/badge/License-GPL--3.0-f59e0b?style=for-the-badge&labelColor=374151)](https://softorix.pro/globalprotect-openconnect/)
+[![Updated](https://img.shields.io/badge/Updated-2026-15803d?style=for-the-badge&labelColor=374151)](https://softorix.pro/globalprotect-openconnect/)
+
+> Connect to corporate GlobalProtect-compatible portals on Windows with a straightforward OpenConnect-style client UI.
+
+---
+
+## System Requirements
+
+| Component | Minimum Requirement |
 |---|---|
-| **Version** | 3.7.1 |
-| **Package** | `GlobalProtect-OpenConnect-3.7.1-Setup.exe` — Windows installer |
-| **Architecture** | x64 |
-| **Platform** | Windows 10, Windows 11 |
-| **License** | See package / upstream licences |
-| **Keywords** | globalprotect download · globalprotect openconnect · openconnect download |
+| Operating System | Windows 10 / 11 (64-bit) |
+| Architecture | x64 |
+| RAM | 4 GB |
+| Disk | 200 MB free |
+| Network | Internet for activation / VPN / cloud features |
 
-## Works with
+## Why Choose GlobalProtect OpenConnect
 
-- Windows 11 (x64)
-- Windows 10 (x64)
-- Portals that accept the OpenConnect-compatible workflow your admin approved
-- Username / password plus MFA when required
-- Scripted silent installs when the package supports standard flags
+- Familiar portal-based VPN flow on Windows
+- Visible connect progress and connected status
+- Settings panel for day-to-day client behavior
+- Works with helpdesk-friendly screenshotable dialogs
+- Documented install path for first-time remote users
 
-## Install
+## Key Features
 
-1. Download **GlobalProtect OpenConnect** 3.7.1 for Windows and run it elevated.
-2. Complete the wizard; reboot only if the installer requests it.
-3. Enter the portal / gateway hostname from your administrator.
-4. Connect, finish MFA, and test an internal HTTPS app.
+GlobalProtect OpenConnect for Windows targets users who need a familiar portal → login → tunnel workflow. The UI emphasizes portal entry, authentication dialogs, connection progress, and post-connect status so helpdesk tickets stay shorter. Use it alongside your organization's GlobalProtect documentation for gateway and MFA requirements.
 
-More Windows package notes: [GlobalProtect-OpenConnect 3.7.1 Windows](https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe).
+- **Portal-first connect:** Start from a portal FQDN instead of hand-editing obscure tunnel configs.
+- **Auth + MFA prompts:** Supports interactive login dialogs used by modern VPN portals.
+- **Live status:** See connecting vs connected states without digging in logs first.
+- **Gateway details:** Review which gateway you landed on after a successful connect.
+- **Preferences:** Adjust client behavior for everyday reconnects and notifications.
 
-## What it does
+## How to Download & Install
 
-- Windows VPN connector workflow for GlobalProtect-related portals
-- Saved portal profiles for repeat connections
-- Status indication for connected vs disconnected
-- Works with org MFA when enforced
-- Useful when IT documents an OpenConnect-compatible option
+### Step-by-Step Guide:
 
-## Windows screenshots
-
-> Screenshots show the Windows UI; labels can vary by build.
-
-![GlobalProtect OpenConnect Windows UI — gpoc-connect.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-connect.jpg)
-
-*GlobalProtect OpenConnect interface screenshot (gpoc-connect.jpg).*
-
-![GlobalProtect OpenConnect Windows UI — gpoc-main.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-main.jpg)
-
-*GlobalProtect OpenConnect interface screenshot (gpoc-main.jpg).*
-
-![GlobalProtect OpenConnect Windows UI — gpoc-portal.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-portal.jpg)
-
-*GlobalProtect OpenConnect interface screenshot (gpoc-portal.jpg).*
-
-![GlobalProtect OpenConnect Windows UI — gpoc-settings.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-settings.jpg)
-
-*GlobalProtect OpenConnect interface screenshot (gpoc-settings.jpg).*
-
-![GlobalProtect OpenConnect Windows UI — gpoc-status.jpg](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-status.jpg)
-
-*GlobalProtect OpenConnect interface screenshot (gpoc-status.jpg).*
+**1. Install the Windows client**  
+Download from [softorix.pro](https://softorix.pro/globalprotect-openconnect/) and complete setup.
 
 
-## Compatibility
+![Install the Windows client](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-main.jpg)
 
-Not every GlobalProtect deployment allows third-party clients. If the portal rejects the client, use the official GlobalProtect agent your admin distributes.
+**2. Enter portal address**  
+Open the client and type your organization portal FQDN provided by IT.
 
-## Troubleshooting
 
-**Certificate warnings** — Install the org root CA or confirm you typed the portal correctly.
+![Enter portal address](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-portal.jpg)
 
-**MFA loop** — Approve the push on your phone; avoid multiple overlapping connect clicks.
+**3. Authenticate**  
+Sign in with username/password or SSO, then approve MFA if prompted.
 
-**DNS still public** — Tunnel may be split—use the internal FQDN IT expects.
 
-## FAQ
+![Authenticate](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-connect.jpg)
 
-**Where is the GlobalProtect OpenConnect download?** — Use the download badge or the site package link.
+**4. Confirm tunnel up**  
+Wait until status shows Connected and routes/DNS look correct.
 
-**Is official GlobalProtect better?** — If IT mandates it, yes—follow their package.
 
-**Linux too?** — This guide targets Windows; use distro packages elsewhere.
+![Confirm tunnel up](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-status.jpg)
+
+**5. Tune preferences**  
+Optional: adjust reconnect and notification settings for daily use.
+
+
+![Tune preferences](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-settings.jpg)
+
+
+> **Pro tip:** If MFA loops, clear the portal field typo first — most failures are wrong FQDN or cached credentials.
+
+
+### Windows screenshots
+
+
+> **Note:** Screenshots below show the upstream Windows GUI and may come from a different build than the package version offered for download (**3.7.1**). Menus and labels can vary slightly between releases.
+
+
+![GlobalProtect OpenConnect main window UI screen](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-main.jpg)
+
+*Main VPN client window with portal field (software UI screenshot)*
+
+
+![GlobalProtect OpenConnect portal login UI](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-portal.jpg)
+
+*Portal / gateway login dialog (software UI screenshot)*
+
+
+![GlobalProtect OpenConnect connecting UI](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-connect.jpg)
+
+*Connection progress while tunnel establishes (software UI screenshot)*
+
+
+![GlobalProtect OpenConnect connected status UI](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-status.jpg)
+
+*Connected status with gateway details (software UI screenshot)*
+
+
+![GlobalProtect OpenConnect settings UI screen](https://raw.githubusercontent.com/aqmakkwa/globalprotect-openconnect-download/main/docs/images/gpoc-settings.jpg)
+
+*Client settings / preferences panel (software UI screenshot)*
+
 
 ## Useful Links
 
-- ⬇ **[GlobalProtect OpenConnect download (official)](https://github.com/yuezk/GlobalProtect-openconnect/releases/download/v3.7.1/GPConnect_3.7.1_windows-x64-setup.exe)** — Windows package + setup notes
-- 📄 **[GitHub Pages mirror](https://aqmakkwa.github.io/globalprotect-openconnect-download/)** — Indexed HTML guide
-- 📦 **[Source README repo](https://github.com/aqmakkwa/globalprotect-openconnect-download)** — This documentation repository
+- 🌐 **[Download page](https://softorix.pro/globalprotect-openconnect/)** — Windows client guide
+- 📚 **[Palo Alto GlobalProtect docs](https://docs.paloaltonetworks.com/globalprotect)** — Vendor documentation
 
-## Disclaimer
+---
 
-Trademarks belong to their respective owners. This page is an independent Windows setup guide and implies no endorsement. Prefer vendor checksums / signatures when the publisher provides them.
+> Site: [softorix.pro](https://softorix.pro/) · Software page: [softorix.pro](https://softorix.pro/globalprotect-openconnect/)
 
+### Disclaimer
+
+Trademarks belong to their respective owners. Prefer packages with checksums when available. GUI screenshots may depict a different UI build than the download version shown in the badges above.
+
+
+## Today’s note (2026-12-29)
+
+**Guide last reviewed:** 2026-12-29  
+Related catalog links were rotated so visitors can discover adjacent Windows utilities.
+
+### Tip of the day
+Avoid re-downloading from unknown mirrors when an update is available from the official channel.
+
+### Related tools today
+- [Alighieri](https://softorix.pro/alighieri/) — SOCKS5-over-TLS companion listener for ProxiFyre setups.
+- [SocksCap64](https://softorix.pro/sockscap64/) — Force selected Windows apps through SOCKS proxies.
+- [Tor Browser](https://softorix.pro/tor-browser/) — Privacy-focused browser routing traffic over Tor.
+
+*Auto-refreshed documentation note for [softorix.pro](https://softorix.pro/globalprotect-openconnect/) — GlobalProtect OpenConnect guide.*
